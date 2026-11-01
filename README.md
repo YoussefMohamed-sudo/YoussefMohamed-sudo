@@ -1,6 +1,6 @@
 # 👋 Youssef Elsheikh
 
-**Full-Stack .NET Developer • Angular Developer • DevOps Explorer**
+**Junior Software Engineer &.. Explorer**
 
 Crafting **high-quality scalable applications**, engineering clean architectures,
 and building automated deployment pipelines using **Docker & Nginx**.
