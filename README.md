@@ -1,6 +1,6 @@
 # 👋 Youssef Elsheikh
 
-**Junior Software Engineer &.. Explorer**
+**Junior Software Engineer &..**
 
 Crafting **high-quality scalable applications**, engineering clean architectures,
 and building automated deployment pipelines using **Docker & Nginx**.
